@@ -1,0 +1,223 @@
+(footprint "Pololu_D24V10F3"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "Pololu"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "ca32cfcb-c3f4-4ab2-a0b4-8894aff897db")
+		(effects
+			(font
+				(size 1 1)
+			)
+		)
+	)
+	(property "Value" "Pololu_D24V10F3"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "0a763670-2ae3-401e-8fe2-8e8a55cce6f4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e59a27d3-6a18-48ea-86f2-d24f41c7a04a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "74ca279d-29cb-4c84-b18c-0577755fba7c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center -8 20.5)
+		(end -7.5 20)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "f81714b8-0ad2-4de4-a7a7-444f59f6205d")
+	)
+	(fp_rect
+		(start -6.5 3.2)
+		(end 7.2 22)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c1fd6f41-a377-4b1d-b9f3-a76ec31a189e")
+	)
+	(fp_rect
+		(start -6 3.7)
+		(end 6.7 21.5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "ba74dc11-b3fa-4211-85ae-ae5043aaf525")
+	)
+	(fp_text user "PG"
+		(at -5.5 18.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "a1779d09-637d-4996-9ad1-f4c52f18dac2")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "SHDN"
+		(at -3.5 18.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "5968b073-7ae2-4d54-9f1f-6e1ca52d4196")
+		(effects
+			(font
+				(size 0.5 0.5)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "VIN"
+		(at -0.5 18.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "2ea1733e-be06-41d2-bede-05d5edcdaf88")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "GND"
+		(at 2 18.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "b57e907e-d9e2-4422-b2c7-0e0c806ad676")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "VOUT"
+		(at 4.5 18.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "6a6ea839-a428-43de-9152-0c2f65445d8f")
+		(effects
+			(font
+				(size 0.5 0.5)
+				(thickness 0.1)
+			)
+			(justify left bottom)
+		)
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "c7273238-86a0-4a77-91a2-a1513e846482")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -4.73 20.23)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(clearance 0.1)
+		(uuid "43d988f1-e1a0-42fd-9552-aabb97b0d19a")
+	)
+	(pad "2" thru_hole circle
+		(at -2.19 20.23)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(clearance 0.1)
+		(uuid "ef749705-7c8a-4ba2-9f00-95b99a2e093d")
+	)
+	(pad "3" thru_hole circle
+		(at 0.35 20.23)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(clearance 0.1)
+		(uuid "7358eb22-06d2-45cf-a422-a706148de584")
+	)
+	(pad "4" thru_hole circle
+		(at 2.89 20.23)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(clearance 0.1)
+		(uuid "3205c5d4-5cda-4fa3-ac4d-66831e36ec3a")
+	)
+	(pad "5" thru_hole circle
+		(at 5.43 20.23)
+		(size 1.8 1.8)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(clearance 0.1)
+		(uuid "209daf1b-4675-4c93-831c-efc5e3d9acb0")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/pololu-1a-step-down-voltage-regulator-d24v10fx.step"
+		(offset
+			(xyz -6 -21.5 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)
