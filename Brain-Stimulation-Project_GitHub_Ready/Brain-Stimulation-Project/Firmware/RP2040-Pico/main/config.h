@@ -10,10 +10,17 @@
 #define I2C_SLAVE_ADDRESS 0x50u  // STRAPS GP26/27/28 NOT CONNECTED on latest PCB
 #define SPI_SPEED 20000000u
 #define SAMPLE_HZ 250000u
-#define FREQ_MIN_MHZ 500u
+#define FREQ_MIN_MHZ 500000u
 #define FREQ_MAX_MHZ 30000000u
 #define REQUEST_MAX_UA 5000u
 #define DAC_MID 32768u
+/* Nominal model: DAC reference 2.500 V, Vref_h 1.250 V, R5=412 ohm.
+ * 5mA peak requires DAC 0.220..2.280 V (82.4% of full DAC span).
+ * This is command scaling only, NOT a measurement or safety limit. */
+#define DAC_FULL_SCALE_MV 2500u
+#define DAC_MID_MV 1250u
+#define HOWLAND_RS_OHMS 412u
+#define NOMINAL_5MA_DAC_SPAN_MV 2060u
 
-#define BENCH_DAC_OUTPUT 0
+#define BENCH_DAC_OUTPUT 1 /* BENCH ONLY: disconnect high-voltage Howland stage during initial validation */
 #define SIM_HEARTBEAT_TIMEOUT_MS 1000u
