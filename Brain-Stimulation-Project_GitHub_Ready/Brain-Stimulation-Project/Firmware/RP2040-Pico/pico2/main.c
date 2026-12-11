@@ -13,10 +13,6 @@
 #include "spi_dac.h"
 #include "hardware/gpio.h"
 
-/* BENCH SIGNAL SOURCE ONLY. NO CURRENT FEEDBACK OR PATIENT SAFETY FEATURES.
- * GP17/18/19 -> AD5063, other hardware must remain DISCONNECTED
- * until low-voltage DAC and timing verification is complete.
- */
 volatile uint32_t g_frequency_mhz = 1000000u; // 1 kHz initial
 volatile uint16_t g_amplitude_ua = 0u;
 volatile uint8_t g_waveform = WAVE_SINE;
@@ -32,10 +28,6 @@ static volatile uint32_t sample_count = 0;
 static volatile uint32_t missed_deadlines = 0;
 static volatile uint16_t latest_code = DAC_MID;
 
-/* Core 1 owns SPI. Core 0 owns I2C and current-command envelope.
- * Fixed interval 4 us. At 30 kHz this gives ~8.33 samples per cycle.
- * The loop is not a hardware-timed DMA engine; measure jitter on a scope.
- */
 static void core1_sample_loop(void) {
     uint32_t phase = 0;
     uint32_t next = time_us_32();
@@ -53,8 +45,7 @@ static void core1_sample_loop(void) {
         }
         uint32_t now = time_us_32();
         if ((int32_t)(now - next) < 0) continue;
-        /* If software misses multiple slots, latch a fault instead of
-         * silently changing the nominal waveform frequency. */
+
         if ((int32_t)(now - next) > 8) {
             missed_deadlines++;
             timing_fault = true;
@@ -73,7 +64,6 @@ static void core1_sample_loop(void) {
     }
 }
 
-/* Channel identification only; does not indicate output or safety status. */
 static void update_channel_led(uint32_t now_ms) {
 #if ENABLE_CHANNEL_LED
     static bool previous_led = false;
