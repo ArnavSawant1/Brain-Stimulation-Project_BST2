@@ -1,0 +1,19 @@
+#pragma once
+#define ESP_SDA_GPIO           8
+#define ESP_SCL_GPIO           9
+#define DDS_CHANNELS          4
+#define DDS_BASE_ADDRESS      0x50
+#define DDS_I2C_HZ            100000
+#define MODE_CONFIG_ONLY          0
+#define MODE_HARDWARE_AUTHORIZED  1
+#define HEARTBEAT_INTERVAL_MS 250
+#define HEARTBEAT_TIMEOUT_MS 1000
+
+#define DDS_OPERATING_MODE MODE_HARDWARE_AUTHORIZED
+
+#define DDS_CMD_HEARTBEAT     0x07
+
+#define DDS_STATUS_INTERVAL_MS 250
+
+#define DDS_FREQ_MIN_MHZ 500000UL
+#define DDS_FREQ_MAX_MHZ 30000000UL
